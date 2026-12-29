@@ -1,0 +1,12 @@
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & temporary files
+*.log
+*.tmp
+
+# Local overrides
+*.local.ps1
+*.local.sh
